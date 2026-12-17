@@ -1,0 +1,40 @@
+<!doctype html><html lang="km"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>518 Mall ·  VIP </title><style>
+*{box-sizing:border-box}body{margin:0;min-height:100svh;background:radial-gradient(ellipse at top,#ece6f5,transparent 65%),#f5f6fa;color:#30273c;font:17px/1.8 system-ui,sans-serif;padding:clamp(36px,12vh,140px) 16px}
+main{max-width:31rem;margin:auto;padding:clamp(24px,6vw,44px);background:white;border:1px solid #dedbe7;border-top:4px solid #c8a35d;border-radius:18px;box-shadow:0 18px 55px #38284512}
+main img{display:block}h1{font-size:1.8rem;margin:1rem 0 .6rem}#notice{margin:.5rem 0}main[data-closed] #notice{border-inline-start:3px solid #aa3746;padding:.7rem 1rem;background:#fff0f1;color:#812c3b;border-radius:6px}#extra{margin-top:1.2rem;padding-top:1rem;border-top:1px solid #ebe6ee}#additional{margin:.3rem 0}
+</style><main><!--LANG_PICKER--><img width="105" src="/brand-logo" alt="518 Mall"><h1>ផ្ទាំង VIP </h1><p id="notice" role="status">សូមចូលតាមតំណផ្ទាល់ដែលហាងផ្ដល់ឱ្យ។</p><div id="extra" hidden><strong>សារពី Admin</strong><p id="additional" style="white-space:pre-wrap;overflow-wrap:anywhere"></p></div></main><script>
+const token=new URLSearchParams(location.hash.slice(1)).get('key');
+const n=document.getElementById('notice');
+let pending=false,done=false;
+let revision='',nextNote=0;
+async function closed(){
+ document.querySelector('main').setAttribute('data-closed','');
+ n.textContent='ផ្ទាំង VIP ត្រូវបានបិទ។ សូមទាក់ទងមក Admin។';
+ if(Date.now()<nextNote)return;
+ nextNote=Date.now()+8000;
+ const [, ,code,name]=location.pathname.split('/');
+ const slug=name?decodeURIComponent(name):undefined;
+ const r=await fetch('/api/closed-notice',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({slug,code,token:token||undefined,revision})});
+ if(!r.ok)return;
+ const data=await r.json();if(!data.revision)return;
+ revision=data.revision;
+ document.getElementById('extra').hidden=!data.message;
+ document.getElementById('additional').textContent=data.message;
+}
+async function check(){
+ if(pending||done||document.hidden)return;pending=true;
+ try{
+  if(location.pathname.startsWith('/vip/')){
+   const r=await fetch(location.pathname+'?ready=1',{cache:'no-store'});
+   if(r.ok&&(await r.json()).ready){done=true;location.reload()}else if(r.ok)await closed();
+   return;
+  }
+  const r=token?await fetch('/api/staff-enter?wait=1',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({token})}):await fetch('/api/me?wait=1',{cache:'no-store'});
+  if(r.ok&&(await r.json()).kind==='staff'){done=true;location.replace('/');return}
+  if(r.status===409){n.textContent=(await r.json()).error;return}
+  if(r.status===423)await closed();
+  else if(r.status===403){done=true;n.textContent='សូមចូលតាមតំណ VIP ដែលមានសុពលភាព។'}
+ }catch{n.textContent='កំពុងរង់ចាំការតភ្ជាប់…'}finally{pending=false}
+}
+if(token||location.search.includes('wait=1')||!location.hash){check();setInterval(check,2000);document.addEventListener('visibilitychange',check)}
+</script></html>

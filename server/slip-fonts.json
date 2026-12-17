@@ -1,0 +1,352 @@
+[
+  {
+    "id": "angkor-regular-400",
+    "label": "Angkor",
+    "file": "angkor-regular",
+    "weight": 400,
+    "variable": false
+  },
+  {
+    "id": "bayon-regular-400",
+    "label": "Bayon",
+    "file": "bayon-regular",
+    "weight": 400,
+    "variable": false
+  },
+  {
+    "id": "battambang-regular-400",
+    "label": "Battambang",
+    "file": "battambang-regular",
+    "weight": 400,
+    "variable": false
+  },
+  {
+    "id": "battambang-black-900",
+    "label": "Battambang Black",
+    "file": "battambang-black",
+    "weight": 900,
+    "variable": false
+  },
+  {
+    "id": "battambang-bold-700",
+    "label": "Battambang Bold",
+    "file": "battambang-bold",
+    "weight": 700,
+    "variable": false
+  },
+  {
+    "id": "battambang-light-300",
+    "label": "Battambang Light",
+    "file": "battambang-light",
+    "weight": 300,
+    "variable": false
+  },
+  {
+    "id": "battambang-thin-100",
+    "label": "Battambang Thin",
+    "file": "battambang-thin",
+    "weight": 100,
+    "variable": false
+  },
+  {
+    "id": "bokor-regular-400",
+    "label": "Bokor",
+    "file": "bokor-regular",
+    "weight": 400,
+    "variable": false
+  },
+  {
+    "id": "chenla-400",
+    "label": "Chenla",
+    "file": "chenla",
+    "weight": 400,
+    "variable": false
+  },
+  {
+    "id": "content-regular-400",
+    "label": "Content",
+    "file": "content-regular",
+    "weight": 400,
+    "variable": false
+  },
+  {
+    "id": "content-bold-700",
+    "label": "Content Bold",
+    "file": "content-bold",
+    "weight": 700,
+    "variable": false
+  },
+  {
+    "id": "dangrek-regular-400",
+    "label": "Dangrek",
+    "file": "dangrek-regular",
+    "weight": 400,
+    "variable": false
+  },
+  {
+    "id": "fasthand-regular-400",
+    "label": "Fasthand",
+    "file": "fasthand-regular",
+    "weight": 400,
+    "variable": false
+  },
+  {
+    "id": "freehand-regular-400",
+    "label": "Freehand",
+    "file": "freehand-regular",
+    "weight": 400,
+    "variable": false
+  },
+  {
+    "id": "hanuman-var-400",
+    "label": "Hanuman",
+    "file": "hanuman-var",
+    "weight": 400,
+    "variable": true
+  },
+  {
+    "id": "hanuman-var-700",
+    "label": "Hanuman Bold",
+    "file": "hanuman-var",
+    "weight": 700,
+    "variable": true
+  },
+  {
+    "id": "hanuman-var-300",
+    "label": "Hanuman Light",
+    "file": "hanuman-var",
+    "weight": 300,
+    "variable": true
+  },
+  {
+    "id": "kantumruypro-var-400",
+    "label": "Kantumruy Pro",
+    "file": "kantumruypro-var",
+    "weight": 400,
+    "variable": true
+  },
+  {
+    "id": "kantumruypro-italic-var-400",
+    "label": "Kantumruy Pro Italic",
+    "file": "kantumruypro-italic-var",
+    "weight": 400,
+    "variable": true
+  },
+  {
+    "id": "kantumruypro-var-600",
+    "label": "Kantumruy Pro Semibold",
+    "file": "kantumruypro-var",
+    "weight": 600,
+    "variable": true
+  },
+  {
+    "id": "kdamthmorpro-regular-400",
+    "label": "Kdam Thmor Pro",
+    "file": "kdamthmorpro-regular",
+    "weight": 400,
+    "variable": false
+  },
+  {
+    "id": "khmer-400",
+    "label": "Khmer",
+    "file": "khmer",
+    "weight": 400,
+    "variable": false
+  },
+  {
+    "id": "kohsantepheap-regular-400",
+    "label": "Koh Santepheap",
+    "file": "kohsantepheap-regular",
+    "weight": 400,
+    "variable": false
+  },
+  {
+    "id": "kohsantepheap-black-900",
+    "label": "Koh Santepheap Black",
+    "file": "kohsantepheap-black",
+    "weight": 900,
+    "variable": false
+  },
+  {
+    "id": "kohsantepheap-bold-700",
+    "label": "Koh Santepheap Bold",
+    "file": "kohsantepheap-bold",
+    "weight": 700,
+    "variable": false
+  },
+  {
+    "id": "kohsantepheap-light-300",
+    "label": "Koh Santepheap Light",
+    "file": "kohsantepheap-light",
+    "weight": 300,
+    "variable": false
+  },
+  {
+    "id": "kohsantepheap-thin-100",
+    "label": "Koh Santepheap Thin",
+    "file": "kohsantepheap-thin",
+    "weight": 100,
+    "variable": false
+  },
+  {
+    "id": "konkhmersleokchher-regular-400",
+    "label": "Konkhmer Sleokchher",
+    "file": "konkhmersleokchher-regular",
+    "weight": 400,
+    "variable": false
+  },
+  {
+    "id": "koulen-regular-400",
+    "label": "Koulen",
+    "file": "koulen-regular",
+    "weight": 400,
+    "variable": false
+  },
+  {
+    "id": "metal-regular-400",
+    "label": "Metal",
+    "file": "metal-regular",
+    "weight": 400,
+    "variable": false
+  },
+  {
+    "id": "moul-regular-400",
+    "label": "Moul",
+    "file": "moul-regular",
+    "weight": 400,
+    "variable": false
+  },
+  {
+    "id": "moulpali-regular-400",
+    "label": "Moulpali",
+    "file": "moulpali-regular",
+    "weight": 400,
+    "variable": false
+  },
+  {
+    "id": "nokora-var-400",
+    "label": "Nokora",
+    "file": "nokora-var",
+    "weight": 400,
+    "variable": true
+  },
+  {
+    "id": "nokora-var-700",
+    "label": "Nokora Bold",
+    "file": "nokora-var",
+    "weight": 700,
+    "variable": true
+  },
+  {
+    "id": "nokora-var-300",
+    "label": "Nokora Light",
+    "file": "nokora-var",
+    "weight": 300,
+    "variable": true
+  },
+  {
+    "id": "notosanskhmer-var-400",
+    "label": "Noto Sans Khmer",
+    "file": "notosanskhmer-var",
+    "weight": 400,
+    "variable": true
+  },
+  {
+    "id": "notosanskhmer-var-700",
+    "label": "Noto Sans Khmer Bold",
+    "file": "notosanskhmer-var",
+    "weight": 700,
+    "variable": true
+  },
+  {
+    "id": "notosanskhmer-var-300",
+    "label": "Noto Sans Khmer Light",
+    "file": "notosanskhmer-var",
+    "weight": 300,
+    "variable": true
+  },
+  {
+    "id": "notoserifkhmer-var-400",
+    "label": "Noto Serif Khmer",
+    "file": "notoserifkhmer-var",
+    "weight": 400,
+    "variable": true
+  },
+  {
+    "id": "notoserifkhmer-var-700",
+    "label": "Noto Serif Khmer Bold",
+    "file": "notoserifkhmer-var",
+    "weight": 700,
+    "variable": true
+  },
+  {
+    "id": "notoserifkhmer-var-300",
+    "label": "Noto Serif Khmer Light",
+    "file": "notoserifkhmer-var",
+    "weight": 300,
+    "variable": true
+  },
+  {
+    "id": "odormeanchey-regular-400",
+    "label": "Odor Mean Chey",
+    "file": "odormeanchey-regular",
+    "weight": 400,
+    "variable": false
+  },
+  {
+    "id": "preahvihear-regular-400",
+    "label": "Preahvihear",
+    "file": "preahvihear-regular",
+    "weight": 400,
+    "variable": false
+  },
+  {
+    "id": "siemreap-400",
+    "label": "Siemreap",
+    "file": "siemreap",
+    "weight": 400,
+    "variable": false
+  },
+  {
+    "id": "suwannaphum-regular-400",
+    "label": "Suwannaphum",
+    "file": "suwannaphum-regular",
+    "weight": 400,
+    "variable": false
+  },
+  {
+    "id": "suwannaphum-black-900",
+    "label": "Suwannaphum Black",
+    "file": "suwannaphum-black",
+    "weight": 900,
+    "variable": false
+  },
+  {
+    "id": "suwannaphum-bold-700",
+    "label": "Suwannaphum Bold",
+    "file": "suwannaphum-bold",
+    "weight": 700,
+    "variable": false
+  },
+  {
+    "id": "suwannaphum-light-300",
+    "label": "Suwannaphum Light",
+    "file": "suwannaphum-light",
+    "weight": 300,
+    "variable": false
+  },
+  {
+    "id": "suwannaphum-thin-100",
+    "label": "Suwannaphum Thin",
+    "file": "suwannaphum-thin",
+    "weight": 100,
+    "variable": false
+  },
+  {
+    "id": "taprom-regular-400",
+    "label": "Taprom",
+    "file": "taprom-regular",
+    "weight": 400,
+    "variable": false
+  }
+]

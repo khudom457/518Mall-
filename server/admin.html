@@ -1,0 +1,220 @@
+<!doctype html><html lang="km"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>518 Mall · គ្រប់គ្រងហាង</title>
+<style>
+@font-face{font-family:Shop;src:url('/receipt-latin-Regular.woff')}*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:#f6f3f6;color:#332637;font:16px/1.65 system-ui,sans-serif}main{width:min(980px,94%);margin:1.5rem auto}header,section{background:white;border:1px solid #dfd4dd;border-radius:14px;padding:clamp(16px,3vw,28px);margin-bottom:14px}header{display:flex;align-items:center;gap:18px}header img{width:96px}h1,h2,p{margin:.25em 0 .65em}h1{font-size:1.4rem}h2{font-size:1.12rem}label{display:block;margin:.6em 0}input,button,select,textarea{font:inherit;border:1px solid #c9bcc7;border-radius:8px;padding:.45em .7em}input,select,textarea{width:100%;color:inherit;background:white}button,a{cursor:pointer}button{background:#633450;color:white;border-color:#633450}a{color:#60364e}button:focus-visible,a:focus-visible{outline:3px solid #c79028}form{max-width:44rem}#signin{max-width:450px;margin:auto}.row,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:.5rem 0}.line{border-top:1px solid #ece6eb;padding:.6rem 0}.line span{overflow-wrap:anywhere}output{display:block;background:#fff7de;padding:.7em;border-radius:7px;overflow-wrap:anywhere}output:empty{display:none}small{color:#69576a}textarea{min-height:5em}.adminNav{display:flex;gap:.65rem;flex-wrap:wrap;margin:.75rem 0}.adminNav a{padding:.35rem .7rem;background:#f4eef2;border-radius:8px;text-decoration:none}.stats{display:flex;gap:10px;flex-wrap:wrap;margin:1rem 0}.stats div{background:#f6f0f4;padding:.6em 1em;border-radius:10px;flex:1;min-width:115px}.stats b{display:block;font-size:1.45rem}.scrollTable{overflow-x:auto}table{width:100%;border-collapse:collapse;text-align:left}td,th{padding:.55em;border-bottom:1px solid #eadfe6}#activityDay{max-width:195px}#logoPreview{display:block;max-height:80px;max-width:200px;object-fit:contain}.online{color:#146648;font-weight:bold}.staffCard{border-top:1px solid #e7dce4;padding:14px 0}.staffCard .row{justify-content:flex-start}.staffCard .actions{gap:8px}.actions button{font-size:14px;padding:.3rem .75rem;min-height:36px}.actions button:first-child,.actions button:last-child{background:#f4eef3;color:#60364e;border-color:#dfd3dc}#sharedNotice{padding-bottom:1rem;margin-bottom:1rem;border-bottom:1px solid #eadfe6}.staffCard input{min-width:0;flex:1 1 180px;font:14px/1.6 system-ui;color:#283d61;background:#f6f9fe}.presence{font-size:.9rem}.presence::before,.online::before{content:"";display:inline-block;width:.65em;height:.65em;background:#9aa2ad;border-radius:50%;margin-right:.5em}.online,.presence.live{color:#145da2}.presence.live::before,.online::before{background:#1683e5;animation:presencePulse 1.8s ease-out infinite}@keyframes presencePulse{0%{box-shadow:0 0 0 0 #1683e56b}85%,100%{box-shadow:0 0 0 6px #1683e500}}@media(prefers-reduced-motion:reduce){.presence.live::before,.online::before{animation:none}}
+body{background:linear-gradient(150deg,#f1eff9,#f7f8fc 55%,#f1f6fb);min-height:100vh;color:#28243a}
+main{width:min(66rem,94%)}header,section{border-color:#dfdfec;box-shadow:0 5px 24px #3028520a}
+header{background:linear-gradient(110deg,#29213e,#442f60 68%,#373d67);color:white;border:0;border-bottom:3px solid #d9b677}
+header img{padding:7px;background:#fffaf5;border-radius:12px}header h1{margin:0}h2{color:#392c56}
+.adminNav{justify-content:flex-start}.adminNav a{background:#f2eef9;color:#49356a}.adminNav a:hover{background:#e9e1f6}
+button{background:#59417a;border-color:#59417a;font-weight:600}button:hover{filter:brightness(.93)}button:disabled{opacity:.65;cursor:wait}
+input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid #76629d;outline-offset:2px}
+.stats div{background:linear-gradient(125deg,#f2eef9,#f7f8fd);border:1px solid #e4dfef}.stats b{color:#49336b}thead{background:#f6f5fa}th{color:#534764}
+#staff{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:12px;margin-top:1rem}
+.staffCard{border:1px solid #dedee9;border-radius:12px;background:#fcfcff;padding:14px;min-width:0}.staffCard strong{overflow-wrap:anywhere}
+.staffCard .row{gap:8px}.staffCard .row:first-child{margin-top:0}.staffCard .actions{margin-bottom:0}
+.accessState{font-size:.875rem;font-weight:650;padding:.12rem .6rem;border-radius:20px}.accessState[data-open="true"]{background:#e0efff;color:#124e91}.accessState[data-open="false"]{background:#ffe9e8;color:#942738}
+.staffCard .actions .toggleLink{color:white;border:0}.staffCard .toggleLink[data-action="open"]{background:#a02e43}.staffCard .toggleLink[data-action="close"]{background:#175eac}
+.staffCard .presence{font-size:.875rem;color:#5b5965}.staffCard .presence.live{color:#145da2}.accessCell{color:#942738;font-weight:600}
+button:focus-visible,a:focus-visible{outline:3px solid #8363b0;outline-offset:2px}#signin input{margin-top:.3rem}
+@media(max-width:540px){main{margin:.8rem auto}header img{width:76px}header h1{font-size:1.15rem}.adminNav{gap:.4rem}.scrollTable th,.scrollTable td{padding:.45rem}}
+
+.staffCard .actions{column-gap:5px;row-gap:6px}.staffCard .actions button{padding:.25rem .52rem}.staffCard .actions .removeLink{color:#922e42;background:white;border-color:#e3c6cc}
+input[type="checkbox"]{width:auto}#historyBox{margin-top:1rem}#historyBox summary{cursor:pointer;font-weight:650}
+#slipGallery{width:min(46rem,90vw);max-height:82vh;border:1px solid #c9c7d2;border-radius:14px;padding:1rem;color:#27233a;background:white}
+#slipGallery::backdrop{background:#211d2a88}
+#slipGallery header{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+#galleryContent article{border-top:1px solid #ddd;padding:.8rem 0}
+#galleryContent img{width:9rem;max-width:100%;height:auto;display:block}
+#historyRows .pictures{display:flex;flex-wrap:wrap;gap:.45rem;max-width:18rem;white-space:normal;font-size:.875rem}
+#historyRows .pictures img{display:block;width:4.75rem;height:auto}
+#galleryContent .pictures{display:flex;flex-wrap:wrap;gap:.6rem}
+#activityRows .viewSlips{color:#214d8a;text-decoration:underline;background:transparent;border:0;padding:.25rem;text-align:left}
+</style>
+<main><header><img src="/brand-logo" alt="518 Mall"><h1>ផ្ទាំងគ្រប់គ្រងហាង</h1><!--LANG_PICKER--></header>
+<output id="msg" role="status"></output>
+<section id="signin"><form id="login"><h2 id="heading">ចូលគណនីអ្នកគ្រប់គ្រង</h2>
+<label>អ៊ីមែលអ្នកគ្រប់គ្រង<input id="email" type="email" autocomplete="username" required></label>
+<label>ពាក្យសម្ងាត់សម្រាប់ 518 Mall<input id="password" type="password" autocomplete="current-password" required></label>
+<button id="enter">ចូលប្រើ</button></form><small>អ្នកប្រើ VIP អាចចូលតាមលីងផ្ទាល់ដែលអ្នកគ្រប់គ្រងផ្ដល់ឱ្យ។</small></section>
+<div id="dashboard" hidden><section><nav><a href="/">បើកផ្ទាំងបញ្ជាទិញ</a><button id="logout">ចាកចេញ</button></nav><div class="adminNav"><a href="#activity">របាយការណ៍</a><a href="#team">លីង VIP</a><a href="#staffTools">មុខងារបុគ្គលិក</a><a href="#access">អ្នកគ្រប់គ្រង</a><a href="#branding">ឡូហ្គោ</a><a href="#texts">អត្ថបទ</a></div></section>
+<dialog id="slipGallery" aria-labelledby="galleryTitle"><header><strong id="galleryTitle"></strong><button type="button" id="galleryClose" aria-label="Close">×</button></header><div id="galleryContent"></div><button id="galleryMore" hidden></button></dialog><section id="activity"><h2>សកម្មភាព VIP និងសន្លឹកព្រីន</h2><label>ថ្ងៃរបាយការណ៍ · ម៉ោងកម្ពុជា <input type="date" id="activityDay"></label>
+<div class="stats"><div>កំពុងប្រើឥឡូវ<b id="onlineTotal">—</b></div><div>សន្លឹកស្នើព្រីន<b id="requestTotal">—</b></div><div>បញ្ជាក់ថាព្រីនរួច<b id="printedTotal">—</b></div></div>
+<div class="scrollTable"><table><thead><tr><th>អ្នកប្រើ / លីង VIP</th><th>ស្ថានភាពឥឡូវ</th><th>ស្នើព្រីន</th><th>ព្រីនរួច</th></tr></thead><tbody id="activityRows"></tbody></table></div><small>ស្ថានភាពបច្ចុប្បន្នផ្អែកលើការបើកទំព័រក្នុង ១២ វិនាទីចុងក្រោយ។ ចំនួនព្រីនរួចគឺចំនួនដែលបុគ្គលិកបានបញ្ជាក់។</small><details id="historyBox"><summary>ប្រវត្តិព្រីនគ្រប់ថ្ងៃ</summary><button type="button" id="historyReload">ផ្ទុកឡើងវិញ</button><div class="scrollTable"><table><thead><tr><th>ថ្ងៃ និងម៉ោង</th><th>អ្នកព្រីន</th><th>ស្នើព្រីន</th><th>លទ្ធផល</th><th id="historyPictures"></th></tr></thead><tbody id="historyRows"></tbody></table></div><button type="button" id="historyMore" hidden>មើលបន្ថែម</button></details></section>
+<section id="staffTools"><h2>មុខងារលើផ្ទាំងបុគ្គលិក</h2><p>ធីកដើម្បីបង្ហាញមុខងារលើគ្រប់លីង VIP។</p><label><input type="checkbox" data-tool="record"> ថតសំឡេងផ្ទាល់</label><label><input type="checkbox" data-tool="voice"> សំឡេង និងទីតាំងដឹក</label><label><input type="checkbox" data-tool="telegram"> ទទួលសារពី Telegram របស់ហាង</label><small id="toolsStatus" role="status"></small></section><section id="team"><h2>លីង VIP</h2><form id="sharedNotice"><label>សាររួមសម្រាប់គ្រប់លីង VIP ដែលបានបិទ<textarea id="noteText" maxlength="600" rows="3"></textarea></label><button>រក្សាទុកសាររួម</button> <span id="noteStatus" role="status"></span></form><form id="createStaff"><label>ឈ្មោះអ្នកប្រើ VIP<input id="staffName" maxlength="120" required></label><label>ចំនួនឧបករណ៍ដែលអាចប្រើបាន<input id="newLimit" type="number" min="1" step="1" value="1" required></label><label><input type="checkbox" id="newPair" checked> កុំព្យូទ័រ ១ + ទូរសព្ទ ១</label><button>បង្កើតលីង VIP</button></form><div id="staffLink"></div><div id="staff"></div></section>
+<section id="access"><h2>អ្នកគ្រប់គ្រង</h2><form id="inviteAdmin"><label>អ៊ីមែលអ្នកគ្រប់គ្រងថ្មី<input id="inviteEmail" type="email" required></label><button>បង្កើតតំណអញ្ជើញ</button></form><div id="adminLink"></div><div id="admins"></div></section>
+<section id="branding"><h2>ឡូហ្គោហាង</h2><p>ប្រើលើផ្ទាំង Admin និងសន្លឹកបញ្ជាទិញ។</p><img id="logoPreview" src="/brand-logo" alt="ឡូហ្គោបច្ចុប្បន្ន"><form id="uploadLogo"><label>ជ្រើសរូបឡូហ្គោថ្មី<input type="file" accept="image/png,image/jpeg,image/webp" id="logoFile" required></label><button>រក្សាទុកឡូហ្គោ</button></form><p><button id="restoreLogo">ប្រើឡូហ្គោដើមវិញ</button></p></section>
+<section id="texts"><h2>កែអត្ថបទក្នុងកម្មវិធី និងលើសន្លឹកព្រីន</h2><form id="editCopy"><label>ភាសា<select id="lang"><option value="km">ខ្មែរ</option><option value="en">English</option><option value="zh">简体中文</option></select></label><label>អត្ថបទដើម<input id="original" list="labels" maxlength="4000" required></label><datalist id="labels"></datalist><label>អត្ថបទថ្មី<textarea id="replacement" maxlength="4000"></textarea></label><small>ជ្រើសពីបញ្ជី ឬចម្លងអត្ថបទដើមមកដាក់។ ទុកអត្ថបទថ្មីឱ្យទទេដើម្បីប្រើអត្ថបទដើមវិញ។</small><p><button>រក្សាទុកអត្ថបទ</button></p></form><div id="changes"></div></section></div></main>
+<script>
+const get=id=>document.getElementById(id);
+const params=new URLSearchParams(location.hash.slice(1)),invite=params.get('invite'),staffKey=params.get('key');
+if(location.hash)history.replaceState(null,'',location.pathname);
+const tell=s=>get('msg').textContent=s;
+async function api(name,body){const r=await fetch((['login','activate'].includes(name)?'__ADMIN_ENTRY__/':'/api/')+name,body===undefined?{}:{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});const data=await r.json();if(!r.ok)throw Error(data.error||'សូមសាកម្តងទៀត។');return data}
+function bind(id,action){get(id).onsubmit=async e=>{e.preventDefault();const btn=e.target.querySelector('button');btn.disabled=true;try{tell('');await action()}catch(err){tell(err.message)}finally{btn.disabled=false}}}
+function row(parent,text,button,fn){const div=document.createElement('div');div.className='row line';const span=document.createElement('span');span.textContent=text;div.append(span);
+ if(button){const b=document.createElement('button');b.textContent=button;b.onclick=async()=>{b.disabled=true;try{await fn()}catch(e){tell(e.message)}finally{b.disabled=false}};div.append(b)}get(parent).append(div)}
+function shareLink(id,url,label){const div=get(id);div.replaceChildren();const p=document.createElement('p');p.textContent=label;const input=document.createElement('input');input.readOnly=true;input.value=url;input.setAttribute('aria-label',label);const btn=document.createElement('button');btn.textContent='ចម្លងតំណ';btn.onclick=async()=>{try{await navigator.clipboard.writeText(url);tell('បានចម្លងតំណ។')}catch{input.select()}};div.append(p,input,btn)}
+let model,activitySequence=0;const lastPresence=new Map();
+const staffCards=new Map();
+function applyStatus(card,enabled,live){
+ card.enabled=Boolean(enabled);
+ card.state.dataset.open=String(Boolean(enabled));
+ card.state.textContent=enabled?'✓ លីងបើក':'⊘ លីងបានបិទ';
+ card.badge.hidden=!enabled;card.badge.textContent=live?'កំពុងប្រើ':'មិនសកម្ម';
+ card.toggle.dataset.action=enabled?'close':'open';
+ card.badge.classList.toggle('live',Boolean(enabled&&live));
+ card.toggle.textContent=enabled?'បិទតំណ':'បើកតំណ';
+}
+function staffCard(f){
+ const root=document.createElement('div');root.className='staffCard';
+ const header=document.createElement('div'),controls=document.createElement('div');header.className=controls.className='row';
+ const name=document.createElement('strong');name.textContent=f.name;
+ const badge=document.createElement('span');badge.className='presence';
+ const toggle=document.createElement('button');toggle.className='toggleLink';
+ const input=document.createElement('input');input.type='url';input.readOnly=true;input.dir='ltr';input.value=f.link;input.setAttribute('aria-label','តំណរបស់ '+f.name);
+ const copy=document.createElement('button');copy.textContent='ចម្លងតំណ';copy.onclick=async()=>{
+  let copied=false;
+  try{await navigator.clipboard.writeText(f.link);copied=true}catch{input.focus();input.select();copied=document.execCommand('copy')}
+  if(copied){copy.textContent='✓ បានចម្លង';tell('បានចម្លងលីង VIP របស់ '+f.name);setTimeout(()=>copy.textContent='ចម្លងតំណ',1800)}
+  else tell('សូមចម្លងលីងដែលបានជ្រើស។');
+ };
+ const state=document.createElement('span');state.className='accessState';
+ const card={state,badge,toggle,enabled:Boolean(f.enabled)};staffCards.set(f.id,card);applyStatus(card,f.enabled,lastPresence.get(f.id)||false);
+ toggle.onclick=async()=>{const enabled=!card.enabled;toggle.disabled=true;
+  try{await api('staff-toggle',{id:f.id,enabled});applyStatus(card,enabled,false);await activity()}catch(e){tell(e.message)}finally{toggle.disabled=false}
+ };
+ controls.classList.add('actions');header.append(name,state,badge);const remove=document.createElement('button');remove.type='button';remove.className='removeLink';remove.textContent='លុបលីង';
+ remove.onclick=async()=>{
+  if(!confirm('លុបលីង VIP របស់ '+f.name+'? អ្នកដែលកំពុងប្រើនឹងបាត់សិទ្ធិចូល។'))return;
+  remove.disabled=true;
+  try{await api('staff-delete',{id:f.id});root.remove();staffCards.delete(f.id);tell('បានលុបលីងរបស់ '+f.name);await activity()}catch(e){tell(e.message)}finally{remove.disabled=false}
+ };
+ controls.append(copy,toggle,remove);root.append(header,input,controls);get('staff').append(root);
+}
+
+const dayInput=get('activityDay');
+dayInput.value=new Date(Date.now()+7*3600000).toISOString().slice(0,10);
+const galleryLabels={
+ km:['មើលរូបសន្លឹក','មិនមានរូបសន្លឹកសម្រាប់កំណត់ត្រានេះ។','គ្មានសំណើព្រីននៅថ្ងៃនេះ។','បង្ហាញបន្ថែម','ស្នើព្រីន','បានបញ្ជាក់','មិនទាន់បញ្ជាក់','កំពុងផ្ទុក…','សន្លឹក'],
+ en:['View slip images','No image saved for this record.','No print requests on this date.','Show more','Requested','Confirmed','Unconfirmed','Loading…','Page'],
+ zh:['查看单据图片','此记录没有保存图片。','当天没有打印请求。','显示更多','请求打印','已确认','未确认','加载中…','页']
+}[document.documentElement.lang]||[];
+function slipPictures(job){
+   const pictures=document.createElement('div');pictures.className='pictures';
+   if(job.images){
+    for(const n of job.images.split(',').map(Number).sort((a,b)=>a-b)){
+     const link=document.createElement('a'),img=document.createElement('img');
+     link.href='/api/slip-image?id='+encodeURIComponent(job.id)+'&page='+n;
+     link.target='_blank';link.rel='noopener';img.loading='lazy';img.src=link.href;img.alt=galleryLabels[8]+' '+n;
+     link.append(img,document.createTextNode(img.alt));pictures.append(link);
+    }
+   }else pictures.textContent=galleryLabels[1];
+   return pictures;
+}
+let galleryVersion=0;
+async function openGallery(person,cursor){
+ const box=get('slipGallery'),body=get('galleryContent'),more=get('galleryMore');
+ const version=++galleryVersion;
+ if(!cursor){
+  get('galleryTitle').textContent=person.name+' · '+dayInput.value;
+  body.textContent=galleryLabels[7];
+  if(!box.open)box.showModal();
+ }
+ more.hidden=true;
+ try{
+  const params=new URLSearchParams({staff:person.id,day:dayInput.value});
+  if(cursor){params.set('before',cursor.created);params.set('id',cursor.id)}
+  const data=await api('slip-gallery?'+params);
+  if(version!==galleryVersion)return;
+  if(!cursor)body.replaceChildren();
+  if(!data.rows.length&&!cursor)body.textContent=galleryLabels[2];
+  for(const job of data.rows){
+   const entry=document.createElement('article'),heading=document.createElement('p');
+   heading.textContent=[new Date(job.created*1000).toLocaleTimeString(document.documentElement.lang,{timeZone:'Asia/Phnom_Penh'}),galleryLabels[4]+' '+job.pages,job.confirmed==null?galleryLabels[6]:galleryLabels[5]+' '+job.confirmed].join(' · ');
+   entry.append(heading);
+   entry.append(slipPictures(job));body.append(entry);
+  }
+  more.textContent=galleryLabels[3];more.hidden=!data.more;
+  more.onclick=()=>openGallery(person,data.rows.at(-1));
+ }catch(error){if(version===galleryVersion)body.append(document.createTextNode(error.message))}
+}
+get('galleryClose').onclick=()=>get('slipGallery').close();
+get('slipGallery').onclose=()=>{galleryVersion++};
+async function activity(){
+ const seq=++activitySequence,data=await api('activity?day='+encodeURIComponent(dayInput.value));
+ if(seq!==activitySequence)return;
+ const rows=get('activityRows');rows.replaceChildren();let online=0,requested=0,printed=0;
+ for(const f of data.rows){
+  const live=f.enabled&&f.seen&&data.time-f.seen<=12;
+  lastPresence.set(f.id,Boolean(live));const card=staffCards.get(f.id);if(card&&!card.toggle.disabled)applyStatus(card,f.enabled,live);
+  const tr=document.createElement('tr');const status=!f.enabled?'តំណបានបិទ':live?'កំពុងប្រើ':'មិនសកម្ម';
+  for(const value of [f.name,status,f.requested,f.printed]){const cell=document.createElement('td');cell.textContent=value;tr.append(cell)}
+  const view=document.createElement('button');view.type='button';view.className='viewSlips';view.textContent=f.name;view.title=galleryLabels[0];view.onclick=()=>openGallery(f);
+  tr.children[0].replaceChildren(view);
+  if(live)tr.children[1].className='online';else if(!f.enabled)tr.children[1].className='accessCell';rows.append(tr);
+  online+=live?1:0;requested+=f.requested;printed+=f.printed;
+ }
+ if(!data.rows.length){const r=rows.insertRow(),cell=r.insertCell();cell.colSpan=4;cell.textContent='មិនទាន់មានលីង VIP។'}
+ get('onlineTotal').textContent=online;get('requestTotal').textContent=requested;get('printedTotal').textContent=printed;
+}
+const updateActivity=()=>activity().catch(e=>tell(e.message));
+dayInput.onchange=updateActivity;
+setInterval(()=>{if(!document.hidden&&!get('dashboard').hidden)updateActivity()},3000);
+get('historyPictures').textContent={km:'រូបសន្លឹក',en:'Slip images',zh:'单据图片'}[document.documentElement.lang];
+let lastPrint=null,loadingHistory=false;
+async function loadHistory(append){
+ if(loadingHistory)return;loadingHistory=true;
+ try{
+  const query=append&&lastPrint?'?before='+lastPrint.created+'&id='+encodeURIComponent(lastPrint.id):'';
+  const data=await api('print-history'+query),body=get('historyRows');
+  if(!append)body.replaceChildren();
+  for(const entry of data.rows){
+   const row=body.insertRow(),time=new Date(entry.created*1000).toLocaleString(document.documentElement.lang,{timeZone:'Asia/Phnom_Penh'});
+   const result=entry.confirmed==null?'បានស្នើព្រីន':entry.confirmed===0?'បានបោះបង់':String(entry.confirmed);
+   for(const value of [time,entry.name,entry.pages,result])row.insertCell().textContent=value;
+   row.insertCell().append(slipPictures(entry));
+  }
+  if(!body.rows.length){const cell=body.insertRow().insertCell();cell.colSpan=5;cell.textContent='មិនទាន់មានប្រវត្តិព្រីន។'}
+  lastPrint=data.rows.at(-1);get('historyMore').hidden=!data.more;
+ }catch(e){tell(e.message)}finally{loadingHistory=false}
+}
+get('historyBox').ontoggle=()=>{if(get('historyBox').open)loadHistory(false)};
+get('historyMore').onclick=()=>loadHistory(true);get('historyReload').onclick=()=>loadHistory(false);
+function reloadLogo(){for(const img of document.querySelectorAll('header img,#logoPreview'))img.src='/brand-logo?v='+Date.now()}
+bind('uploadLogo',async()=>{
+ const file=get('logoFile').files[0];if(!file||file.size>10000000)throw Error('សូមជ្រើសរូបតូចជាង ១០ MB។');
+ const img=new Image(),url=URL.createObjectURL(file);
+ try{img.src=url;await img.decode();const scale=Math.min(1,560/img.width,280/img.height),canvas=document.createElement('canvas');
+ canvas.width=Math.max(1,Math.round(img.width*scale));canvas.height=Math.max(1,Math.round(img.height*scale));canvas.getContext('2d').drawImage(img,0,0,canvas.width,canvas.height);
+ await api('logo',{png:canvas.toDataURL('image/png').split(',')[1]});reloadLogo();tell('បានរក្សាទុកឡូហ្គោ។')}finally{URL.revokeObjectURL(url)}
+});
+get('restoreLogo').onclick=async()=>{try{await api('logo',{png:null});reloadLogo();tell('បានប្រើឡូហ្គោដើមវិញ។')}catch(e){tell(e.message)}};
+
+function labels(){const dl=get('labels');dl.replaceChildren();for(const s of model.labels[get('lang').value]){const o=document.createElement('option');o.value=s;dl.append(o)}}
+function editValue(){const record=model?.copy.find(v=>v.lang===get('lang').value&&v.original===get('original').value);get('replacement').value=record?.replacement||''}
+const switches=document.querySelectorAll('#staffTools [data-tool]');
+for(const control of switches)control.onchange=async()=>{
+ const enabled=control.checked;control.disabled=true;
+ try{await api('staff-tool',{tool:control.dataset.tool,enabled});get('toolsStatus').textContent='✓ បានរក្សាទុក'}
+ catch(err){control.checked=!enabled;get('toolsStatus').textContent=err.message}
+ finally{control.disabled=false}
+};
+async function refresh(){const management=api('manage'),report=updateActivity();model=await management;for(const control of switches)if(!control.disabled)control.checked=!!model.tools[control.dataset.tool];if(!get('noteText').dataset.dirty)get('noteText').value=model.sharedNotice||'';get('signin').hidden=true;get('dashboard').hidden=false;
+ for(const id of ['staff','admins','changes'])get(id).replaceChildren();
+ staffCards.clear();for(const f of model.staff)staffCard(f);await report;
+ for(const a of model.admins)row('admins',a.email+' · '+(a.owner?'ម្ចាស់ហាង':a.active?'អ្នកគ្រប់គ្រង':'រង់ចាំបើកគណនី'));
+ for(const v of model.copy)row('changes',v.original+' → '+v.replacement,'កែ',()=>{get('lang').value=v.lang;labels();get('original').value=v.original;editValue();get('replacement').focus()});labels()}
+bind('login',async()=>{await api(invite?'activate':'login',{email:get('email').value,password:get('password').value,token:invite});get('password').value='';location.replace('__ADMIN_ENTRY__')});
+get('noteText').oninput=()=>{get('noteText').dataset.dirty='1';get('noteStatus').textContent=''};
+bind('sharedNotice',async()=>{const text=get('noteText').value;await api('vip-note',{message:text});if(get('noteText').value===text){delete get('noteText').dataset.dirty;get('noteStatus').textContent='✓ បានរក្សាទុក'}});
+function syncPair(){get('newLimit').disabled=get('newPair').checked;get('newLimit').closest('label').hidden=get('newPair').checked;if(get('newPair').checked)get('newLimit').value='2'}
+get('newPair').onchange=syncPair;syncPair();
+bind('createStaff',async()=>{await api('staff-new',{name:get('staffName').value,limit:get('newLimit').valueAsNumber,paired:get('newPair').checked});get('staffName').value='';await refresh()});
+bind('inviteAdmin',async()=>{const r=await api('admin-invite',{email:get('inviteEmail').value});shareLink('adminLink',r.link,'ផ្ញើតំណនេះទៅអ្នកគ្រប់គ្រងថ្មី។ តំណមានសុពលភាព ២៤ ម៉ោង។');await refresh()});
+bind('editCopy',async()=>{await api('copy',{lang:get('lang').value,original:get('original').value,replacement:get('replacement').value});await refresh();tell('បានរក្សាទុក។ ការកែប្រែបង្ហាញពេលបើកទំព័របញ្ជាទិញម្ដងទៀត។')});
+get('logout').onclick=async()=>{try{await api('logout',{});location.replace('__ADMIN_ENTRY__')}catch(e){tell(e.message)}};
+get('lang').onchange=()=>{labels();editValue()};get('original').onchange=editValue;
+(async()=>{if(staffKey){get('signin').hidden=true;try{await api('staff-enter',{token:staffKey});location.replace('/')}catch(e){tell(e.message)}}
+ else if(invite){get('email').value=params.get('email')||'';get('heading').textContent='បង្កើតពាក្យសម្ងាត់សម្រាប់គណនីនេះ';get('password').minLength=10;get('password').autocomplete='new-password';get('enter').textContent='បើកគណនី';}
+ else if(/*ADMIN_READY*/false){try{await refresh()}catch(e){tell(e.message)}}})();
+</script></html>

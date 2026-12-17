@@ -1,0 +1,685 @@
+{
+  "order": {
+    "Voice and delivery address": "语音与送货地址",
+    "Forward voice to bot": "转发语音给机器人",
+    "In Telegram, forward the customer’s voice message to the store bot. In the inbox, select the voice message and use it.": "在 Telegram 中把客户语音转发给商店机器人，然后在收件箱中选择该语音。",
+    "Open store bot": "打开商店机器人",
+    "Choose an audio file": "选择音频文件",
+    "The first transcription needs internet to download the Khmer-capable speech model. Audio is processed on this device.": "首次转写需要联网下载高棉语模型。音频在本设备上处理。",
+    "Cancel transcription": "取消转写",
+    "Voice transcript": "语音文字",
+    "Spoken delivery address": "语音中的送货地址",
+    "Use address in order": "使用此送货地址",
+    "Choose one or more chat screenshots for the same customer.": "请选择同一客户的一张或多张聊天截图。",
+    "Apply combined order": "应用合并订单",
+    "Delivery options": "配送选项",
+    "0 for free delivery": "免费配送请输入 0",
+    "Paste the message here": "在此粘贴消息",
+    "e.g. Dish soap 1 L × 2 bottles": "例如：洗洁精 1 升 × 2 瓶",
+    "e.g. $8.40 or paid": "例如：$8.40 或已付款",
+    "Copy this message": "复制消息",
+    "Message template copied.": "已复制消息模板。",
+    "Check for duplicate names and enter prices in dollars.": "请检查重名商品，并以美元输入价格。",
+    "Check your products and delivery fee.": "请检查商品和运费。",
+    "Prices saved on this device.": "价格已保存在此设备上。",
+    "Prices apply to this session. Browser storage is unavailable.": "价格仅在本次会话有效。",
+    "Subtotal ": "商品小计 ",
+    "Delivery ": "运费 ",
+    "Total ": "总计 ",
+    "Check quantity or price: ": "请检查数量或价格：",
+    "Enter a delivery fee (0 for free delivery).": "请输入运费（免运费请输入 0）。",
+    "Please complete: ": "请填写：",
+    "Review the order, then print.": "请核对订单后打印。",
+    "Enter a valid bot token.": "请输入有效的机器人令牌。",
+    "Disconnect": "断开连接",
+    "Receiving messages from @": "正在接收消息：@",
+    "Disconnected.": "已断开连接。",
+    "This bot is already connected to another service. Use a dedicated order bot.": "此机器人已连接其他服务，请使用专用机器人。",
+    "Connection failed. Check your token and internet connection, then reconnect.": "连接失败，请检查令牌和网络后重试。",
+    "Select messages for one order from one customer.": "请选择同一客户的一笔订单消息。",
+    "Choose your printer and 100 × 150 mm paper. If printing does not open, save the PDF and print it.": "请选择打印机和 100 × 150 毫米纸张。若无法打开打印窗口，请下载 PDF 打印。",
+    "Open Telegram and attach the downloaded PDF.": "请打开 Telegram 并附上下载的 PDF。",
+    "Open the downloaded PDF to print.": "打开下载的 PDF 进行打印。",
+    "PDF creation failed. Open this form in a browser and try again.": "生成 PDF 失败，请在浏览器中重试。",
+    "Clear this form and start a new order?": "清空表单并开始新订单？",
+    "Reading text ": "正在识别文字 ",
+    "Preparing photo…": "正在准备图片…",
+    "Starting the photo reader…": "正在启动图片识别…",
+    "Reading text…": "正在识别文字…",
+    "Reading the message again for the address and phone number…": "正在重新识别地址和电话号码…",
+    "Photo read. Check the name, phone and address.": "识别完成，请核对姓名、电话和地址。",
+    "Check the photo and fill in: ": "请查看图片并填写：",
+    "No readable text. Choose a clear photo showing the name and message.": "未识别到文字，请选择清晰的聊天截图。",
+    "Could not read the photo. Open the form in a browser and try a cropped PNG or JPG.": "无法读取图片，请尝试裁剪后的 PNG 或 JPG。",
+    "Enter a dedicated store bot token from @BotFather, keep this page open, and give customers the bot link.": "输入从 @BotFather 获取的商店机器人令牌，保持页面打开，并把机器人链接发给客户。",
+    "Chat photo for review": "核对聊天截图",
+    "Amount to collect": "待收金额",
+    "Products": "商品",
+    "Phone": "电话",
+    "Delivery address": "送货地址",
+    "Please send your delivery details, product sizes and quantities.": "请发送送货信息、商品规格及数量。",
+    " and ": " 和 ",
+    "Open in a JavaScript-enabled browser to choose a photo and print.": "请使用支持 JavaScript 的浏览器选择图片和打印。",
+    "Order form": "订单管理",
+    "Product prices and delivery": "商品价格与运费",
+    "Add product": "添加商品",
+    "Default delivery fee ($)": "默认运费（美元）",
+    "Free delivery": "免运费",
+    "Set delivery fee": "设置运费",
+    "Save prices": "保存价格",
+    "Read a chat photo": "识别聊天截图",
+    "រូបនេះត្រូវបានអានលើឧបករណ៍របស់បង។ Choose a screenshot showing the chat name, phone and address.": "图片在本设备上识别。请选择包含姓名、电话和地址的截图。",
+    "Choose photo": "选择图片",
+    "Take photo": "拍照",
+    "Recognized text": "识别文字",
+    "Telegram inbox": "Telegram 收件箱",
+    "Bot Token": "机器人令牌",
+    "Connect Telegram": "连接 Telegram",
+    "Select order messages": "选择订单消息",
+    "Use selected messages": "使用所选消息",
+    "Customer message": "客户消息",
+    "Read message": "识别消息",
+    "Copy message template": "复制消息模板",
+    "Recipient name": "收件人姓名",
+    "Phone *": "电话 *",
+    "Delivery address *": "送货地址 *",
+    "Products, sizes and quantities *": "商品、规格和数量 *",
+    "Select product": "选择商品",
+    "Quantity": "数量",
+    "Add to order": "加入订单",
+    "Delivery fee for this order ($)": "本单运费（美元）",
+    "Order total": "订单总额",
+    "Preview": "预览",
+    "Print order": "打印订单",
+    "Share PDF": "分享 PDF",
+    "Save PDF": "保存 PDF",
+    "New order": "新订单",
+    "Edit order": "编辑订单",
+    "Print": "打印",
+    "Delivery slip": "送货单",
+    "Open the mobile app": "在手机上打开",
+    "Product name": "商品名称",
+    "Unit price": "单价",
+    "Open PDF to print": "打开 PDF 打印",
+    "☾ Dark": "☾ 深色",
+    "☀ Light": "☀ 浅色",
+    "Switch to dark mode": "切换到深色模式",
+    "Switch to light mode": "切换到浅色模式",
+    "USD rate": "美元汇率",
+    "Check rate · ": "检查汇率 · ",
+    " (this session)": "（本次会话）",
+    " KHR": " 瑞尔",
+    "Shop rate ": "商店汇率 ",
+    "Products and prices saved.": "已保存商品和价格。",
+    "Catalog changed. Reload this page.": "商品目录已有更新，请刷新页面。",
+    "Could not save. Please try again.": "保存失败，请重试。",
+    "Delivery area": "配送区域",
+    "Choose area": "选择区域",
+    "Phnom Penh": "金边",
+    "Province": "外省",
+    "Paid": "已付款",
+    "Unpaid": "未付款",
+    "Delivery company": "配送公司",
+    "Choose or enter a company": "选择或输入公司名称",
+    "Payment status": "付款状态",
+    "Save products and prices": "保存商品和价格",
+    "🎙 Record voice": "🎙 录音",
+    "■ Stop and transcribe": "■ 停止并转写",
+    "Apply voice details to order": "将语音信息填入订单",
+    "Voice": "语音",
+    "Voice import is off.": "语音导入已关闭。",
+    "Select one voice message at a time.": "请每次选择一条语音。",
+    "Reconnect the bot.": "请重新连接机器人。",
+    "Product": "商品",
+    "Qty": "数量",
+    "Price": "单价",
+    "Amount": "金额",
+    "Subtotal": "小计",
+    "Delivery": "配送",
+    "Free": "免费",
+    "Exchange rate": "汇率",
+    "Order total in riels": "瑞尔总额",
+    "Previous slip": "上一张",
+    "Next slip": "下一张",
+    "Slip templates": "打印模板",
+    "Swipe left to browse, then tap a slip.": "向左滑动浏览，轻点选择模板。",
+    "Original slip": "原版模板",
+    "Could not save on this device.": "无法保存到本设备。",
+    "★ Favorite saved": "★ 已收藏",
+    "☆ Save as favorite": "☆ 收藏模板",
+    "Please try again.": "请重试。",
+    "Recipient": "收件人",
+    "Staff sender": "寄件员工",
+    "Delivery  ": "运费  ",
+    "Total": "总计",
+    "518 Mall delivery slip": "518 Mall 送货单",
+    "Could not record the print request. Please retry.": "无法记录打印请求，请重试。",
+    "Customer name · check against the original": "客户姓名 · 请核对原图",
+    "Products and quantities from the photos": "图片中的商品和数量",
+    "Check quantities and prices before calculating.": "请核对数量和价格后计算。",
+    "Total including delivery ": "含运费总计 ",
+    "All fields": "所有字段",
+    "Scan in order": "按顺序识别",
+    "Field for photo ": "图片字段 ",
+    "Move up": "上移",
+    "Move down": "下移",
+    "Remove": "移除",
+    "Name in photo ": "图片中的姓名 ",
+    "Unreadable": "无法识别",
+    "Could not read these photos. Try clearer screenshots.": "无法识别这些图片，请使用更清晰的截图。",
+    "Read ": "已识别 ",
+    " · Conflicting fields: ": " · 信息冲突：",
+    " · Check the name and fill in any conflicting quantities before applying.": " · 请核对姓名并补充有冲突的数量。",
+    "Combined order": "合并订单",
+    "Add more photos or change their order before scanning.": "识别前可添加图片或调整顺序。",
+    "Identify sender": "寄件人信息",
+    "Select staff member": "选择员工",
+    "Sender name": "寄件人姓名",
+    "Sender phone": "寄件人电话",
+    "Save sender": "保存寄件人",
+    "Could not save on this device": "无法保存到本设备",
+    "Enter a new sender": "输入新寄件人",
+    "Enter the sender name": "请输入寄件人姓名",
+    "This name is already in the list": "此姓名已存在",
+    "Saved": "已保存",
+    "Sign out": "退出登录",
+    "Messenger inbox": "Messenger 收件箱",
+    "Import voice from Messenger": "从 Messenger 导入语音",
+    "Choose saved recording": "选择已保存的录音",
+    "Choose audio up to 5 minutes and 20 MB.": "请选择不超过 5 分钟、20 MB 的音频。",
+    "Connect the bot, then use Forward on the original Telegram voice message and choose the store bot.": "连接机器人后，在 Telegram 中转发原始语音消息并选择商店机器人。",
+    "Copy a Messenger message and paste it below. On Android, install 518 Mall in Chrome to receive text when sharing to other apps is available.": "复制 Messenger 消息并粘贴到下方。在安卓设备上，可通过 Chrome 安装 518 Mall，在支持分享时接收文本。",
+    "Copy and paste the message again.": "请重新复制并粘贴消息。",
+    "Could not open the microphone. Check microphone permission in your browser.": "无法打开麦克风，请检查浏览器权限。",
+    "Could not transcribe. Check the connection, try MP3, or paste the transcript below.": "无法转录。请检查网络、尝试 MP3 或在下方粘贴文字。",
+    "Create order from this message": "使用此消息创建订单",
+    "Delivery address applied.": "已采用送货地址。",
+    "Downloading model": "正在下载模型",
+    "Loading the speech model onto this device…": "正在此设备上加载语音模型…",
+    "On Android, install 518 Mall from the Chrome menu first. In Messenger, hold the voice message and choose Share and 518 Mall if offered. If only chats appear, import a saved copy of the recording.": "在安卓设备上，先从 Chrome 菜单安装 518 Mall。长按 Messenger 语音消息，选择分享至 518 Mall。如果只有聊天选项，请导入已保存的录音。",
+    "Open in Chrome or Safari, or choose a saved recording.": "请用 Chrome 或 Safari 打开，或选择已保存的录音。",
+    "Opening audio…": "正在打开音频…",
+    "Order message": "订单消息",
+    "Paste the text or choose an audio file.": "请粘贴文本或选择音频文件。",
+    "Please record again.": "请重新录音。",
+    "Receive a Messenger message": "接收 Messenger 消息",
+    "Recording interrupted. Try again.": "录音中断，请重试。",
+    "Recording… Speak, then tap Stop.": "正在录音，请说话，完成后点击停止。",
+    "Retrieving audio…": "正在获取音频…",
+    "Review the delivery address, then select Use address.": "核对送货地址后，选择使用地址。",
+    "Review the transcript and specify the order details.": "请核对转录文本并填写订单详情。",
+    "Speech was unclear. Record a shorter phrase or enter the transcript below.": "语音不清晰。请缩短录音或在下方输入文字。",
+    "Telegram audio could not be retrieved. Save the recording and choose the audio file.": "无法获取 Telegram 音频。请保存录音并选择音频文件。",
+    "The shared audio could not be opened. Share again or choose a recording under 20 MB.": "无法打开分享的音频。请重新分享或选择小于 20 MB 的录音。",
+    "Transcribing Khmer voice…": "正在转录高棉语语音…",
+    "Voice details applied.": "已采用语音信息。",
+    "Art deco": "装饰艺术",
+    "Berry silk": "莓果丝绸",
+    "Emerald classic": "经典翡翠",
+    "Emerald medal": "翡翠勋章",
+    "Ice blue": "冰蓝",
+    "Onyx gold": "黑金",
+    "Rose gold": "玫瑰金",
+    "Royal blue": "宝蓝",
+    "Cancelled.": "已取消。",
+    "Carrier: ": "承运商：",
+    "Vireak Buntham": "Vireak Buntham 物流",
+    " ☀ Light": " ☀ 浅色",
+    "Jade": "翡翠",
+    "Lagoon": "海蓝",
+    "Ruby": "红宝石",
+    "Amethyst": "紫水晶",
+    "Midnight": "午夜蓝",
+    "Blush": "浅粉",
+    "Copper": "铜金",
+    "Turquoise": "青绿",
+    "Import audio from Messenger": "导入 Messenger 语音",
+    "Sender phone (optional)": "寄件人电话（选填）"
+  },
+  "admin": {
+    "518 Mall · គ្រប់គ្រងហាង": [
+      "518 Mall · Store administration",
+      "518 Mall · 商店管理"
+    ],
+    "ផ្ទាំងគ្រប់គ្រងហាង": [
+      "Store administration",
+      "商店管理"
+    ],
+    "ចូលគណនីអ្នកគ្រប់គ្រង": [
+      "Administrator sign-in",
+      "管理员登录"
+    ],
+    "អ៊ីមែលអ្នកគ្រប់គ្រង": [
+      "Admin email",
+      "管理员邮箱"
+    ],
+    "ពាក្យសម្ងាត់សម្រាប់ 518 Mall": [
+      "518 Mall password",
+      "518 Mall 密码"
+    ],
+    "ចូលប្រើ": [
+      "Sign in",
+      "登录"
+    ],
+    "អ្នកប្រើ VIP អាចចូលតាមលីងផ្ទាល់ដែលអ្នកគ្រប់គ្រងផ្ដល់ឱ្យ។": [
+      "VIP users can open the personal link supplied by their administrator.",
+      "VIP 用户请通过管理员提供的专属链接进入。"
+    ],
+    "បើកផ្ទាំងបញ្ជាទិញ": [
+      "Open orders",
+      "打开订单"
+    ],
+    "ចាកចេញ": [
+      "Sign out",
+      "退出"
+    ],
+    "របាយការណ៍": [
+      "Reports",
+      "报表"
+    ],
+    "លីង VIP": [
+      "VIP links",
+      "VIP 链接"
+    ],
+    "មុខងារបុគ្គលិក": [
+      "Staff tools",
+      "员工工具"
+    ],
+    "អ្នកគ្រប់គ្រង": [
+      "Administrator",
+      "管理员"
+    ],
+    "ឡូហ្គោ": [
+      "Logo",
+      "标志"
+    ],
+    "អត្ថបទ": [
+      "Text",
+      "文字"
+    ],
+    "សកម្មភាព VIP និងសន្លឹកព្រីន": [
+      "VIP activity and printing",
+      "VIP 活动与打印"
+    ],
+    "ថ្ងៃរបាយការណ៍ · ម៉ោងកម្ពុជា": [
+      "Report date · Cambodia time",
+      "报表日期 · 柬埔寨时间"
+    ],
+    "កំពុងប្រើឥឡូវ": [
+      "Online now",
+      "当前在线"
+    ],
+    "សន្លឹកស្នើព្រីន": [
+      "Prints requested",
+      "申请打印张数"
+    ],
+    "បញ្ជាក់ថាព្រីនរួច": [
+      "Confirmed sheets",
+      "确认打印张数"
+    ],
+    "អ្នកប្រើ / លីង VIP": [
+      "User / VIP link",
+      "用户 / VIP 链接"
+    ],
+    "ស្ថានភាពឥឡូវ": [
+      "Current status",
+      "当前状态"
+    ],
+    "ស្នើព្រីន": [
+      "Requested",
+      "申请打印"
+    ],
+    "ព្រីនរួច": [
+      "Printed",
+      "已打印"
+    ],
+    "ស្ថានភាពបច្ចុប្បន្នផ្អែកលើការបើកទំព័រក្នុង ១២ វិនាទីចុងក្រោយ។ ចំនួនព្រីនរួចគឺចំនួនដែលបុគ្គលិកបានបញ្ជាក់។": [
+      "Activity reflects the last 12 seconds. Confirmed sheets reflect user confirmations.",
+      "在线状态根据最近 12 秒的活动更新，确认张数由用户确认。"
+    ],
+    "ប្រវត្តិព្រីនគ្រប់ថ្ងៃ": [
+      "Print history · all dates",
+      "所有日期的打印记录"
+    ],
+    "ផ្ទុកឡើងវិញ": [
+      "Refresh",
+      "刷新"
+    ],
+    "ថ្ងៃ និងម៉ោង": [
+      "Date and time",
+      "日期和时间"
+    ],
+    "អ្នកព្រីន": [
+      "Printed by",
+      "打印人"
+    ],
+    "លទ្ធផល": [
+      "Result",
+      "结果"
+    ],
+    "មើលបន្ថែម": [
+      "Show more",
+      "查看更多"
+    ],
+    "មុខងារលើផ្ទាំងបុគ្គលិក": [
+      "Staff workspace tools",
+      "员工界面功能"
+    ],
+    "ធីកដើម្បីបង្ហាញមុខងារលើគ្រប់លីង VIP។": [
+      "Select a tool to show it on every VIP link.",
+      "勾选后将在所有 VIP 链接中显示该功能。"
+    ],
+    "ថតសំឡេងផ្ទាល់": [
+      "Record voice",
+      "现场录音"
+    ],
+    "សំឡេង និងទីតាំងដឹក": [
+      "Voice and delivery address",
+      "语音与送货地址"
+    ],
+    "ទទួលសារពី Telegram របស់ហាង": [
+      "Store Telegram inbox",
+      "商店 Telegram 收件箱"
+    ],
+    "សាររួមសម្រាប់គ្រប់លីង VIP ដែលបានបិទ": [
+      "Shared message for closed VIP links",
+      "已关闭 VIP 链接的公共消息"
+    ],
+    "រក្សាទុកសាររួម": [
+      "Save shared message",
+      "保存公共消息"
+    ],
+    "ឈ្មោះអ្នកប្រើ VIP": [
+      "VIP user name",
+      "VIP 用户名"
+    ],
+    "ចំនួនឧបករណ៍ដែលអាចប្រើបាន": [
+      "Device limit",
+      "设备数量上限"
+    ],
+    "កុំព្យូទ័រ ១ + ទូរសព្ទ ១": [
+      "1 computer + 1 phone",
+      "1 台电脑 + 1 部手机"
+    ],
+    "បង្កើតលីង VIP": [
+      "Create VIP link",
+      "创建 VIP 链接"
+    ],
+    "អ៊ីមែលអ្នកគ្រប់គ្រងថ្មី": [
+      "New administrator email",
+      "新管理员邮箱"
+    ],
+    "បង្កើតតំណអញ្ជើញ": [
+      "Create invitation",
+      "创建邀请链接"
+    ],
+    "ឡូហ្គោហាង": [
+      "Store logo",
+      "商店标志"
+    ],
+    "ប្រើលើផ្ទាំង Admin និងសន្លឹកបញ្ជាទិញ។": [
+      "Shown on the admin dashboard and order slips.",
+      "用于管理面板和送货单。"
+    ],
+    "ជ្រើសរូបឡូហ្គោថ្មី": [
+      "Choose a new logo",
+      "选择新标志"
+    ],
+    "រក្សាទុកឡូហ្គោ": [
+      "Save logo",
+      "保存标志"
+    ],
+    "ប្រើឡូហ្គោដើមវិញ": [
+      "Restore original logo",
+      "恢复原始标志"
+    ],
+    "កែអត្ថបទក្នុងកម្មវិធី និងលើសន្លឹកព្រីន": [
+      "Edit application and slip text",
+      "编辑应用及送货单文字"
+    ],
+    "ភាសា": [
+      "Language",
+      "语言"
+    ],
+    "អត្ថបទដើម": [
+      "Original text",
+      "原始文字"
+    ],
+    "អត្ថបទថ្មី": [
+      "Replacement text",
+      "替换文字"
+    ],
+    "ជ្រើសពីបញ្ជី ឬចម្លងអត្ថបទដើមមកដាក់។ ទុកអត្ថបទថ្មីឱ្យទទេដើម្បីប្រើអត្ថបទដើមវិញ។": [
+      "Choose from the list or paste the original text. Leave the replacement empty to restore the original.",
+      "从列表中选择或粘贴原文。替换文字留空可恢复原文。"
+    ],
+    "រក្សាទុកអត្ថបទ": [
+      "Save text",
+      "保存文字"
+    ],
+    "✓ លីងបើក": [
+      "✓ Link open",
+      "✓ 链接已开启"
+    ],
+    "⊘ លីងបានបិទ": [
+      "⊘ Link closed",
+      "⊘ 链接已关闭"
+    ],
+    "កំពុងប្រើ": [
+      "Online",
+      "在线"
+    ],
+    "មិនសកម្ម": [
+      "Inactive",
+      "未活动"
+    ],
+    "បិទតំណ": [
+      "Close link",
+      "关闭链接"
+    ],
+    "បើកតំណ": [
+      "Open link",
+      "开启链接"
+    ],
+    "ចម្លងតំណ": [
+      "Copy link",
+      "复制链接"
+    ],
+    "✓ បានចម្លង": [
+      "✓ Copied",
+      "✓ 已复制"
+    ],
+    "លុបលីង": [
+      "Delete link",
+      "删除链接"
+    ],
+    "តំណបានបិទ": [
+      "Link disabled",
+      "链接已关闭"
+    ],
+    "មិនទាន់មានលីង VIP។": [
+      "No VIP links yet.",
+      "暂无 VIP 链接。"
+    ],
+    "បានស្នើព្រីន": [
+      "Requested",
+      "已申请打印"
+    ],
+    "បានបោះបង់": [
+      "Cancelled",
+      "已取消"
+    ],
+    "មិនទាន់មានប្រវត្តិព្រីន។": [
+      "No print history yet.",
+      "暂无打印记录。"
+    ],
+    "✓ បានរក្សាទុក": [
+      "✓ Saved",
+      "✓ 已保存"
+    ],
+    "ម្ចាស់ហាង": [
+      "Owner",
+      "店主"
+    ],
+    "រង់ចាំបើកគណនី": [
+      "Pending activation",
+      "待激活"
+    ],
+    "កែ": [
+      "Edit",
+      "编辑"
+    ],
+    "រក្សាទុក": [
+      "Save",
+      "保存"
+    ],
+    "ផ្ទាំង VIP": [
+      "VIP workspace",
+      "VIP 工作区"
+    ],
+    "សារពី Admin": [
+      "Message from Admin",
+      "管理员留言"
+    ],
+    "ផ្ទាំង VIP ត្រូវបានបិទ។ សូមទាក់ទងមក Admin។": [
+      "VIP access is closed. Please contact Admin.",
+      "VIP 链接已关闭，请联系管理员。"
+    ],
+    "សូមចូលតាមតំណ VIP ដែលមានសុពលភាព។": [
+      "Please use a valid VIP link.",
+      "请使用有效的 VIP 链接。"
+    ],
+    "សូមចូលតាមតំណផ្ទាល់ដែលហាងផ្ដល់ឱ្យ។": [
+      "Please open your personal store link.",
+      "请打开商店提供的专属链接。"
+    ],
+    "លីង VIP នេះបានគ្រប់ចំនួនឧបករណ៍ហើយ។ សូមទាក់ទង Admin។": [
+      "This VIP link has reached its device limit. Please contact Admin.",
+      "此 VIP 链接已达到设备数量上限，请联系管理员。"
+    ],
+    "បានចម្លងលីង VIP របស់ ": [
+      "Copied the VIP link for ",
+      "已复制 VIP 链接："
+    ],
+    "សូមចម្លងលីងដែលបានជ្រើស។": [
+      "Please copy the selected link.",
+      "请复制选中的链接。"
+    ],
+    "សូមសាកម្តងទៀត។": [
+      "Please try again.",
+      "请重试。"
+    ],
+    "តំណរបស់ ": [
+      "Link for ",
+      "链接："
+    ],
+    "លុបលីង VIP របស់ ": [
+      "Delete VIP link for ",
+      "删除 VIP 链接："
+    ],
+    "បានលុបលីងរបស់ ": [
+      "Deleted the link for ",
+      "已删除链接："
+    ],
+    "សូមជ្រើសរូបតូចជាង ១០ MB។": [
+      "Select an image smaller than 10 MB.",
+      "请选择小于 10 MB 的图片。"
+    ],
+    "បានប្រើឡូហ្គោដើមវិញ។": [
+      "Original logo restored.",
+      "已恢复原始标志。"
+    ],
+    "ផ្ញើតំណនេះទៅអ្នកគ្រប់គ្រងថ្មី។ តំណមានសុពលភាព ២៤ ម៉ោង។": [
+      "Send this link to the new administrator. It is valid for 24 hours.",
+      "请将此链接发给新管理员，有效期为 24 小时。"
+    ],
+    "ឡូហ្គោបច្ចុប្បន្ន": [
+      "Current logo",
+      "当前标志"
+    ],
+    "បានចម្លងតំណ។": [
+      "Link copied.",
+      "链接已复制。"
+    ],
+    "? អ្នកដែលកំពុងប្រើនឹងបាត់សិទ្ធិចូល។": [
+      "? Current users will lose access.",
+      "？当前用户将失去访问权限。"
+    ],
+    "បានរក្សាទុកឡូហ្គោ។": [
+      "Logo saved.",
+      "标志已保存。"
+    ],
+    "បានរក្សាទុក។ ការកែប្រែបង្ហាញពេលបើកទំព័របញ្ជាទិញម្ដងទៀត។": [
+      "Saved. Reopen the order page to see the changes.",
+      "已保存。重新打开订单页即可查看更改。"
+    ],
+    "បង្កើតពាក្យសម្ងាត់សម្រាប់គណនីនេះ": [
+      "Create a password for this account",
+      "为此账户设置密码"
+    ],
+    "បើកគណនី": [
+      "Activate account",
+      "激活账户"
+    ],
+    "កំពុងរង់ចាំការតភ្ជាប់…": [
+      "Waiting for a connection…",
+      "正在等待连接…"
+    ],
+    "សូមជ្រើសរូប PNG តូចជាងនេះ។": [
+      "Choose a smaller PNG image.",
+      "请选择较小的 PNG 图片。"
+    ],
+    "សូមបញ្ចូលចំនួនឧបករណ៍ចាប់ពី ១ ឡើងទៅ។": [
+      "Enter at least one device.",
+      "设备数量至少为 1。"
+    ],
+    "សូមបញ្ចូលឈ្មោះបុគ្គលិក។": [
+      "Enter a name.",
+      "请输入姓名。"
+    ],
+    "សូមពិនិត្យចំនួនសន្លឹក។": [
+      "Check the sheet count.",
+      "请检查页数。"
+    ],
+    "សូមពិនិត្យតំណ និងប្រើពាក្យសម្ងាត់ពី ១០ ដល់ ២៥៦ តួ។": [
+      "Check the link and enter a password of 10 to 256 characters.",
+      "请检查链接，并输入 10 至 256 位密码。"
+    ],
+    "សូមពិនិត្យអត្ថបទ។": [
+      "Check the text.",
+      "请检查文本。"
+    ],
+    "សូមពិនិត្យអ៊ីមែល។": [
+      "Check the email address.",
+      "请检查电子邮箱。"
+    ],
+    "សូមសរសេរសារត្រឹម ៦០០ តួអក្សរ។": [
+      "Use up to 600 characters.",
+      "最多可输入 600 个字符。"
+    ],
+    "សិទ្ធិចូលប្រើមិនត្រឹមត្រូវ ឬតំណត្រូវបានបិទ។": [
+      "Access denied or link disabled.",
+      "没有访问权限或链接已关闭。"
+    ],
+    "លីង VIP មិនត្រឹមត្រូវ។": [
+      "Invalid VIP link.",
+      "VIP 链接无效。"
+    ],
+    "គណនីនេះបានបើករួចហើយ។": [
+      "This account is already active.",
+      "此账户已激活。"
+    ],
+    "សូមសាកម្តងទៀតក្រោយ ១៥ នាទី។": [
+      "Try again in 15 minutes.",
+      "请在 15 分钟后重试。"
+    ],
+    "មិនអាចបញ្ចប់សំណើបានទេ។ សូមសាកម្តងទៀត។": [
+      "Could not complete the request. Please try again.",
+      "无法完成请求。请重试。"
+    ],
+    "518 Mall": [
+      "518 Mall",
+      "518 商城"
+    ]
+  }
+}

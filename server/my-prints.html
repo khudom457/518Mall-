@@ -1,0 +1,144 @@
+<!doctype html><html lang="km"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>518 Mall · VIP</title>
+<style>
+*{box-sizing:border-box}body{background:#f6f5fa;color:#30293c;margin:0;font:16px/1.65 system-ui,sans-serif}main{max-width:900px;margin:auto;padding:20px}header,.bar,.images{display:flex;gap:.8rem;align-items:center;flex-wrap:wrap}header{justify-content:space-between}section,article{background:white;border:1px solid #ddd8e5;border-radius:12px;padding:1rem;margin:.8rem 0}button,input,select{font:inherit;padding:.45rem .65rem;border-radius:8px;border:1px solid #c8c4d1}button{cursor:pointer;background:#f5f2fa;color:#312643}button:disabled{opacity:.5;cursor:default}a{color:#374d94}.images label{display:grid;justify-items:start;cursor:pointer}.images img{width:90px;height:auto;border:1px solid #dcd8e4}.pick{display:grid;gap:.25rem}.pick:has(input:checked) .thumb{outline:3px solid #5044a4}.thumb{padding:0;background:white;line-height:0}.viewer{width:min(94vw,700px);max-height:94vh;padding:.6rem;border:0;border-radius:12px}.viewer::backdrop{background:#161221bd}.viewer header{position:sticky;top:0;background:white}.viewer img{display:block;width:100%;height:auto}.images label:has(input:disabled){opacity:.6}h1{font-size:1.45rem}.sheet{display:none}#tools{position:sticky;top:0;z-index:1;box-shadow:0 2px 8px #30293c18}#share{background:#45438d;color:white}#summary{font-weight:650}
+#workArea{position:relative;line-height:0}#editPage{display:block;width:100%;height:auto;cursor:crosshair}#mark{position:absolute;pointer-events:none;border:2px dashed #4059ae;background:#6685e42b}.edit-tools{display:flex;align-items:center;flex-wrap:wrap;gap:.5rem;margin:.5rem 0}.edit-tools input[type=text]{width:min(100%,20rem)}#editor[open]{width:min(97vw,760px)}#editor p{margin:.3rem 0}
+@media print{html,body{background:white;margin:0;padding:0}main,.viewer{display:none!important}.sheet{display:block;width:100%;height:auto;break-after:page}.sheet:last-child{break-after:auto}}
+</style><style id="paper"></style>
+<main><header><strong>518 Mall · VIP</strong><a id="back" href="/"></a></header><h1 id="heading"></h1>
+<section><label><span id="dayLabel"></span> <input type="date" id="day"></label><p id="summary"></p></section>
+<section id="tools"><div class="bar"><select id="layout"></select><button id="print" disabled></button><button id="share" disabled></button><span id="count"></span></div><div id="notice" role="status"></div></section>
+<div id="jobs"></div><button id="more" hidden></button></main><dialog class="viewer" id="viewer" aria-labelledby="viewerTitle"><header><strong id="viewerTitle"></strong><button id="closeViewer" type="button">×</button></header><img id="fullSlip" alt=""></dialog><div id="output"></div>
+<script>
+/*PDF_WRITER*/
+/*PRINT_STAMP*/
+const lang=document.documentElement.lang;
+const t={
+ km:['ប្រវត្តិព្រីនរបស់ខ្ញុំ','ត្រឡប់ទៅបញ្ជាទិញ','ថ្ងៃ · ម៉ោងកម្ពុជា','ស្នើព្រីន','បញ្ជាក់ថាព្រីនរួច','របាយការណ៍ A4 · ៤ សន្លឹកក្នុងមួយទំព័រ','ស្លាក 100 × 150 mm','ព្រីន','ចែករំលែក PDF ទៅ Telegram','បានជ្រើស','សន្លឹក','គ្មានរូបសម្រាប់សំណើនេះ។','គ្មានសំណើព្រីននៅថ្ងៃនេះ។','មើលបន្ថែម','បានទាញយក PDF។ សូមភ្ជាប់ឯកសារនេះក្នុង Telegram។','កំពុងផ្ទុក…','សូមផ្ទុកឡើងវិញ ហើយសាកម្ដងទៀត។','បញ្ជាក់ចំនួនព្រីនរួច','ចំនួនសន្លឹកដែលបានព្រីនចេញពិតប្រាកដ','របាយការណ៍ព្រីន','មិនទាន់បញ្ជាក់','សូមធីកជ្រើសសន្លឹក។'],
+ en:['My print history','Back to orders','Day · Cambodia time','Requested','Confirmed printed','A4 report · 4 slips per page','100 × 150 mm labels','Print','Share PDF to Telegram','Selected','Page','No saved image for this request.','No print requests on this date.','Show more','PDF downloaded. Attach it in Telegram.','Loading…','Refresh and try again.','Confirm printed count','Sheets actually printed','Print report','Unconfirmed','Select slips to print or share.'],
+ zh:['我的打印记录','返回订单','日期 · 柬埔寨时间','申请打印','已确认打印','A4 报表 · 每页四张','100 × 150 毫米标签','打印','分享 PDF 到 Telegram','已选','页','此记录没有图片。','当天没有打印请求。','更多','PDF 已下载，请在 Telegram 中发送该文件。','加载中…','请刷新后重试。','确认打印数量','实际打印张数','打印报表','未确认','请选择要打印或分享的单据。']
+}[lang];
+const el=id=>document.getElementById(id),set=(id,i)=>el(id).textContent=t[i];
+set('heading',0);set('back',1);set('dayLabel',2);set('print',7);set('share',8);set('more',13);
+el('layout').add(new Option(t[5],'report'));el('layout').add(new Option(t[6],'labels'));
+el('day').value=new Date(Date.now()+25200000).toISOString().slice(0,10);
+let generation=0,build=0,last,summary,scope,ready;
+const selected=new Map();
+const viewer=el('viewer');
+el('closeViewer').ariaLabel={km:'បិទ',en:'Close',zh:'关闭'}[lang];
+el('closeViewer').onclick=()=>viewer.close();
+viewer.onclose=()=>el('fullSlip').removeAttribute('src');
+const editLabel={km:'កែ និងព្រីនឡើងវិញ',en:'Edit and reprint',zh:'编辑并重新打印'}[lang];
+async function reopen(job,button){
+ button.disabled=true;
+ try{
+  const r=await fetch('/api/my-print-draft?'+new URLSearchParams({scope,id:job.id}));if(!r.ok)throw Error();
+  const {draft}=await r.json();
+  const copy=draft||{legacyId:job.id,legacyPages:String(job.images||'').split(',').map(Number).filter(n=>n>0).sort((a,b)=>a-b)};
+  sessionStorage.setItem('518mall.switchDraft.staff-'+scope,JSON.stringify(copy));
+  location.assign('/?lang='+lang+'#order');
+ }catch{el('notice').textContent=t[16];button.disabled=false}
+}
+async function load(append=false){
+ const version=++generation;
+ if(!append){selected.clear();el('jobs').replaceChildren();el('summary').textContent='';prepare()}
+ el('more').hidden=true;el('notice').textContent=t[15];
+ try{
+  const q=new URLSearchParams({day:el('day').value});
+  if(append){q.set('before',last.created);q.set('id',last.id)}
+  const response=await fetch('/api/my-prints?'+q);
+  if(!response.ok)throw Error();
+  const data=await response.json();if(version!==generation)return;
+  if(append&&scope!==data.scope){load();return}
+  scope=data.scope;summary=data.summary;
+  el('summary').textContent=[summary.name,t[3]+' '+summary.requested,t[4]+' '+summary.printed].join(' · ');
+  data.rows.forEach(addJob);last=data.rows.at(-1);el('more').hidden=!data.more;
+  el('notice').textContent=data.rows.length?'':t[12];
+ }catch{if(version===generation)el('notice').textContent=t[16]}
+}
+function addJob(job){
+ const card=document.createElement('article'),time=new Date(job.created*1000).toLocaleTimeString(lang,{timeZone:'Asia/Phnom_Penh'});
+ const title=document.createElement('strong');title.textContent=[time,t[3]+' '+job.pages,job.confirmed==null?t[20]:t[4]+' '+job.confirmed].join(' · ');card.append(title);
+ if(job.confirmed==null){
+  const confirm=document.createElement('button');confirm.textContent=t[17];
+  confirm.onclick=async()=>{
+   const value=prompt(t[18]+' (0–'+job.pages+')');
+   if(value===null)return;
+   if(!/^\d+$/.test(value)||Number(value)>job.pages){el('notice').textContent=t[18]+' (0–'+job.pages+')';return}
+   confirm.disabled=true;
+   try{const r=await fetch('/api/print-confirm',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:job.id,pages:Number(value)})});if(!r.ok)throw Error();await load()}catch{el('notice').textContent=t[16];confirm.disabled=false}
+  };card.append(document.createElement('br'),confirm)
+ }
+ const group=document.createElement('div');group.className='images';
+ if(!job.images)group.textContent=t[11];
+ else for(const page of job.images.split(',').map(Number).sort((a,b)=>a-b)){
+  const label=document.createElement('label'),check=document.createElement('input'),img=new Image();
+  const url='/api/my-print-image?'+new URLSearchParams({scope,id:job.id,page});
+  img.src=url;img.loading='lazy';img.alt=t[10]+' '+page;check.type='checkbox';
+  check.onchange=()=>{if(check.checked)selected.set(url,img);else selected.delete(url);prepare()};
+  const pick=document.createElement('div'),thumb=document.createElement('button');
+  pick.className='pick';thumb.className='thumb';thumb.type='button';
+  thumb.setAttribute('aria-label',({km:'មើលសន្លឹកធំ',en:'Enlarge slip',zh:'放大单据'}[lang])+' · '+time+' · '+img.alt);
+  thumb.onclick=()=>{el('viewerTitle').textContent=time+' · '+img.alt;el('fullSlip').src=url;el('fullSlip').alt=img.alt;viewer.showModal()};
+  check.setAttribute('aria-label',time+' · '+img.alt);label.append(check,document.createTextNode(img.alt));
+
+  thumb.append(img);pick.append(thumb,label);group.append(pick)
+ }
+ card.append(group);
+ const actions=document.createElement('div');actions.className='bar';
+ const edit=document.createElement('button');edit.textContent=editLabel;edit.onclick=()=>reopen(job,edit);
+ const remove=document.createElement('button');remove.textContent={km:'លុបប្រវត្តិនេះ',en:'Delete record',zh:'删除记录'}[lang];
+ remove.onclick=async()=>{
+  if(!window.confirm(({km:'លុបកំណត់ត្រានេះ និងរូបសន្លឹកទាំងអស់របស់វា?',en:'Delete this record and all its slip images?',zh:'删除这条记录及其所有单据图片？'}[lang])+' · '+time))return;
+  remove.disabled=true;
+  try{const r=await fetch('/api/my-print-delete',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({scope,id:job.id})});if(!r.ok)throw Error();await load()}catch{remove.disabled=false;el('notice').textContent=t[16]}
+ };
+ actions.append(edit,remove);card.append(actions);el('jobs').append(card)
+}
+async function prepare(){
+ const version=++build,images=Array.from(selected.values()),report=el('layout').value==='report';
+ ready=null;el('output').replaceChildren();el('share').disabled=el('print').disabled=true;
+ el('count').textContent=t[9]+' '+images.length;
+ el('notice').textContent=images.length?'':t[21];
+
+ if(!images.length)return;
+ try{
+  await Promise.all(images.map(img=>img.decode()));
+  if(version!==build)return;
+  const w=report?1654:1200,h=report?2339:1800;
+  ready={images,report,w,h};
+  el('print').disabled=el('share').disabled=false;el('notice').textContent='';
+ }catch{if(version===build)el('notice').textContent=t[16]}
+}
+function* outputPages(){
+ if(!ready)return;
+ const {images,report,w,h}=ready,now=new Date();
+  function canvas(){const c=document.createElement('canvas');c.width=w;c.height=h;const ctx=c.getContext('2d');ctx.fillStyle='#fff';ctx.fillRect(0,0,w,h);return ctx}
+  function fit(ctx,img,x,y,width,height){const scale=Math.min(width/img.naturalWidth,height/img.naturalHeight);const dw=img.naturalWidth*scale,dh=img.naturalHeight*scale;ctx.drawImage(img,x+(width-dw)/2,y+(height-dh)/2,dw,dh)}
+  for(let offset=0;offset<images.length;offset+=report?4:1){
+  if(report){
+   const ctx=canvas();ctx.fillStyle='#222';ctx.font='bold 38px sans-serif';ctx.fillText(t[19]+' · '+summary.name,48,64,w-96);
+   ctx.font='28px sans-serif';ctx.fillText(el('day').value+'   ·   '+t[3]+' '+summary.requested+'   ·   '+t[4]+' '+summary.printed,48,118,w-96);
+   images.slice(offset,offset+4).forEach((im,i)=>fit(ctx,im,40+(i%2)*790,155+Math.floor(i/2)*1070,775,1050));
+   yield stampedPage(ctx.canvas,now,lang);
+  }else{const ctx=canvas();fit(ctx,images[offset],0,0,w,h);yield stampedPage(ctx.canvas,now,lang)}
+  }
+}
+function refreshOutput(){
+ if(!ready)return;
+ const output=Array.from(outputPages());
+ for(const page of output)page.className='sheet';
+ el('output').replaceChildren(...output);
+ el('paper').textContent='@page{size:'+(ready.report?'A4 portrait':'100mm 150mm')+';margin:0}';
+ return output;
+}
+window.addEventListener('beforeprint',refreshOutput);
+el('share').onclick=async()=>{
+ if(!ready)return;
+ const encoded=Array.from(outputPages(),c=>c.toDataURL('image/jpeg',.9).split(',')[1]);
+ const {report,w,h}=ready,blob=makePdf(encoded,report?595.276:283.4646,report?841.89:425.1969,w,h);
+ const file=new File([blob],'518-Mall-'+el('day').value+'.pdf',{type:'application/pdf'}),data={files:[file]};
+ try{if(navigator.canShare?.(data)){await navigator.share(data);return}}catch(e){if(e.name==='AbortError')return}
+ const a=document.createElement('a'),url=URL.createObjectURL(file);a.href=url;a.download=file.name;a.click();setTimeout(()=>URL.revokeObjectURL(url),60000);el('notice').textContent=t[14]
+};
+el('print').onclick=()=>{if(ready)window.print()};el('day').onchange=()=>load();el('more').onclick=()=>load(true);el('layout').onchange=prepare;load();
+</script></html>

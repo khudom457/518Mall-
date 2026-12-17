@@ -1,11 +1,5 @@
-<div align="center">
+# 518 Mall Orders
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Order entry, slip previews, print history and PDF printing in Khmer, English and Chinese.
 
-  <h1>Built with AI Studio</h2>
-
-  <p>The fastest path from prompt to production with Gemini.</p>
-
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+Run `node scripts/build.mjs` in this directory to build the client and server into `dist/`. The server uses a D1 binding named `DB` with the migrations in `drizzle/`. Configure your own Sites project ID, administrator routes, owner email and bootstrap hash before deploying a separate instance.
