@@ -158,8 +158,11 @@ const server = http.createServer(async (req, res) => {
     const proto =
       (typeof protoHeader === 'string' ? protoHeader.split(',')[0].trim() : '') ||
       'http';
-    const reqHost =
+    const rawHost =
       req.headers['x-forwarded-host'] || req.headers.host || `localhost:${port}`;
+    const reqHost =
+      (Array.isArray(rawHost) ? rawHost[0] : rawHost).split(',')[0].trim() ||
+      `localhost:${port}`;
     const fullUrl = new URL(req.url || '/', `${proto}://${reqHost}`).href;
 
     const headers = new Headers();
@@ -215,3 +218,10 @@ const server = http.createServer(async (req, res) => {
 server.listen(port, host, () => {
   console.log(`518 Mall Orders listening on http://${host}:${port}`);
 });
+
+for (const signal of ['SIGINT', 'SIGTERM']) {
+  process.on(signal, () => {
+    server.close(() => process.exit(0));
+    setTimeout(() => process.exit(0), 500).unref();
+  });
+}
